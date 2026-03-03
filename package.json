@@ -1,0 +1,23 @@
+{
+  "name": "server-search",
+  "version": "1.0.0",
+  "description": "DashScope WebSearch MCP Server - 基于 MCP 协议实现的阿里云 DashScope 网络搜索服务",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "dashscope",
+    "websearch",
+    "aliyun",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1"
+  }
+}
